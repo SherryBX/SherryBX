@@ -1,125 +1,139 @@
 <div align="center">
 
-```
-    ✧･ﾟ: *✧･ﾟ:*    *:･ﾟ✧*:･ﾟ✧
-
-         S  H  E  R  R  Y
-
-    ✧･ﾟ: *✧･ﾟ:*    *:･ﾟ✧*:･ﾟ✧
-```
-
-<img src="https://readme-typing-svg.demolab.com?font=Crimson+Text&weight=400&size=22&duration=4000&pause=1000&color=8B9DC3&center=true&vCenter=true&width=600&lines=The+world+puts+off+its+mask+of+vastness;to+its+lover.;It+becomes+small+as+one+song;as+one+kiss+of+the+eternal." alt="Typing SVG" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img width="840" alt="Sherry — Systems, Reverse Engineering & Tooling" src="./assets/hero-dark.svg" />
+</picture>
 
 <br>
 
-[![Blog](https://img.shields.io/badge/Blog-sherry77.me-8B9DC3?style=flat-square&logo=astro&logoColor=white)](https://sherry77.me/)
-[![GitHub](https://img.shields.io/badge/@SherryBX-2b303a?style=flat-square&logo=github&logoColor=white)](https://github.com/SherryBX)
-<img src="https://komarev.com/ghpvc/?username=SherryBX&color=8B9DC3&style=flat-square&label=visitors" alt="Profile Views" />
+<a href="https://sherry77.me/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/nav-blog-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/nav-blog-light.svg" />
+    <img height="32" alt="Blog sherry77.me" src="./assets/nav-blog-dark.svg" />
+  </picture>
+</a>
+&nbsp;
+<a href="https://github.com/SherryBX?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/nav-repos-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/nav-repos-light.svg" />
+    <img height="32" alt="Repositories" src="./assets/nav-repos-dark.svg" />
+  </picture>
+</a>
+&nbsp;
+<a href="https://github.com/SherryBX">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/nav-profile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/nav-profile-light.svg" />
+    <img height="32" alt="@SherryBX" src="./assets/nav-profile-dark.svg" />
+  </picture>
+</a>
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/overview-light.svg" />
+  <img width="840" alt="Account Overview" src="./assets/overview-dark.svg" />
+</picture>
 
 </div>
 
----
+### Selected Work
 
 <div align="center">
 
-### ✨ *Stray Birds*
+<a href="https://github.com/SherryBX/XiaoQi-sgmodule">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-XiaoQi-sgmodule-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-XiaoQi-sgmodule-light.svg" />
+    <img width="410" alt="XiaoQi-sgmodule" src="./assets/card-XiaoQi-sgmodule-dark.svg" />
+  </picture>
+</a>&nbsp;&nbsp;
+<a href="https://github.com/SherryBX/Glaykuku">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-Glaykuku-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-Glaykuku-light.svg" />
+    <img width="410" alt="Glaykuku" src="./assets/card-Glaykuku-dark.svg" />
+  </picture>
+</a>
 
-> *"Let life be beautiful like summer flowers and death like autumn leaves."*
-> — Rabindranath Tagore
+<a href="https://github.com/SherryBX/librepods">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-librepods-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-librepods-light.svg" />
+    <img width="410" alt="librepods" src="./assets/card-librepods-dark.svg" />
+  </picture>
+</a>&nbsp;&nbsp;
+<a href="https://github.com/SherryBX/ZHIMOwriter">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-ZHIMOwriter-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-ZHIMOwriter-light.svg" />
+    <img width="410" alt="ZHIMOwriter" src="./assets/card-ZHIMOwriter-dark.svg" />
+  </picture>
+</a>
 
-<sub>夏花绚烂，秋叶静美 · 写工具、做逆向、留白造物</sub>
+<a href="https://github.com/SherryBX/md2picgo">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-md2picgo-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-md2picgo-light.svg" />
+    <img width="410" alt="md2picgo" src="./assets/card-md2picgo-dark.svg" />
+  </picture>
+</a>&nbsp;&nbsp;
+<a href="https://github.com/SherryBX/ArticlePrintOptimizer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-ArticlePrintOptimizer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/card-ArticlePrintOptimizer-light.svg" />
+    <img width="410" alt="ArticlePrintOptimizer" src="./assets/card-ArticlePrintOptimizer-dark.svg" />
+  </picture>
+</a>
 
 </div>
 
 <br>
 
----
+### More Projects
 
-<div align="center">
-
-### 🌿 *Selected Creations*
-
-| Project | What it does | Stars |
+| Repository | Focus | Stack |
 |---|---|---|
-| **[XiaoQi-sgmodule](https://github.com/SherryBX/XiaoQi-sgmodule)** | Shadowrocket 去广告聚合模块 · 面向 iOS 50 MB 内存红线的轻稳双版 | ![Stars](https://img.shields.io/github/stars/SherryBX/XiaoQi-sgmodule?style=flat-square&color=8B9DC3&labelColor=2b303a&label=) |
-| **[Glaykuku](https://github.com/SherryBX/Glaykuku)** | Windows 原生悬浮命令启动器 · Tauri 2 + Rust + React | ![Stars](https://img.shields.io/github/stars/SherryBX/Glaykuku?style=flat-square&color=8B9DC3&labelColor=2b303a&label=) |
-| **[librepods](https://github.com/SherryBX/librepods)** | AirPods Max 2 (A3454) + Android 17 / HyperOS 4 深度改造分支 | ![Stars](https://img.shields.io/github/stars/SherryBX/librepods?style=flat-square&color=8B9DC3&labelColor=2b303a&label=) |
-| **[Leave-debugger](https://github.com/SherryBX/Leave-debugger)** | 基于 Hook 绕过网页无限 `debugger` 的油猴脚本 | ![Stars](https://img.shields.io/github/stars/SherryBX/Leave-debugger?style=flat-square&color=8B9DC3&labelColor=2b303a&label=) |
-| **[md2picgo](https://github.com/SherryBX/md2picgo)** | 批量将 Markdown 本地图片上传至图床并回写链接 | ![Stars](https://img.shields.io/github/stars/SherryBX/md2picgo?style=flat-square&color=8B9DC3&labelColor=2b303a&label=) |
-| **[ZHIMOwriter](https://github.com/SherryBX/ZHIMOwriter)** | 智茉微信公众号 Markdown 排版工作台（所见即所得双主题） | ![Stars](https://img.shields.io/github/stars/SherryBX/ZHIMOwriter?style=flat-square&color=8B9DC3&labelColor=2b303a&label=) |
-| **[ArticlePrintOptimizer](https://github.com/SherryBX/ArticlePrintOptimizer)** | 多论坛文章净化与打印/PDF 导出油猴脚本 | ![Stars](https://img.shields.io/github/stars/SherryBX/ArticlePrintOptimizer?style=flat-square&color=8B9DC3&labelColor=2b303a&label=) |
-| **[yakit-hotpatch-skill](https://github.com/SherryBX/yakit-hotpatch-skill)** | Yaklang / Yakit MITM 热补丁模板与加解密重签工作流 | ![Stars](https://img.shields.io/github/stars/SherryBX/yakit-hotpatch-skill?style=flat-square&color=8B9DC3&labelColor=2b303a&label=) |
+| **[yakit-hotpatch-skill](https://github.com/SherryBX/yakit-hotpatch-skill)** | Wrapped JSON decrypt-repack & re-sign templates for Yakit MITM | Yaklang · MITM |
+| **[DouyinSparkPanel](https://github.com/SherryBX/DouyinSparkPanel)** | Automated spark renewal with FastAPI panel & Feishu alerts | Python · Playwright |
+| **[iOS-Location-Spoofer-Web](https://github.com/SherryBX/iOS-Location-Spoofer-Web)** | Remote bypass toggle & parallel Amap / OSM / Photon search | HTML · MITM |
+| **[astro-gyoza](https://github.com/SherryBX/astro-gyoza)** | Source of [sherry77.me](https://sherry77.me/) static blog on Cloudflare Pages | Astro · React |
 
+<br>
+
+### Engineering Stack
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img width="840" alt="Engineering Stack" src="./assets/stack-dark.svg" />
+</picture>
 </div>
 
 <br>
 
----
+### Contribution Activity
 
 <div align="center">
-
-### 🎨 *Garden of Craft*
-
-| Area | Stack |
-|---|---|
-| **Desktop & Native** | Rust · Tauri 2 · Kotlin · Android / LSPosed |
-| **Web & Content** | TypeScript · React · Astro · Tailwind CSS |
-| **Automation & Tooling** | Python · FastAPI · Playwright · Tampermonkey |
-| **Reverse & Traffic** | MITM · Shadowrocket · Yaklang · Frida |
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-### 🍃 *Moments & Ripples*
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=SherryBX&hide_border=true&background=00000000&ring=8B9DC3&fire=DEB887&currStreakNum=e6edf3&currStreakLabel=8B9DC3&sideNums=e6edf3&sideLabels=8b949e&dates=8b949e" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=SherryBX&hide_border=true&background=00000000&ring=8B9DC3&fire=DEB887&currStreakNum=57606a&currStreakLabel=8B9DC3&sideNums=57606a&sideLabels=6e7781&dates=6e7781" />
-  <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=SherryBX&hide_border=true&background=00000000&ring=8B9DC3&fire=DEB887&currStreakNum=57606a&currStreakLabel=8B9DC3&sideNums=57606a&sideLabels=6e7781&dates=6e7781" />
-</picture>
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=SherryBX&hide_border=true&bg_color=00000000&color=8b949e&line=8B9DC3&point=DEB887&area=true&area_color=2f4259" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=SherryBX&hide_border=true&bg_color=00000000&color=57606a&line=8B9DC3&point=DEB887&area=true&area_color=8B9DC3" />
-  <img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=SherryBX&hide_border=true&bg_color=00000000&color=57606a&line=8B9DC3&point=DEB887&area=true&area_color=8B9DC3" />
-</picture>
-
-<br><br>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SherryBX/SherryBX/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SherryBX/SherryBX/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/SherryBX/SherryBX/output/github-contribution-grid-snake.svg" />
+  <img width="840" alt="Contribution Snake" src="https://raw.githubusercontent.com/SherryBX/SherryBX/output/github-contribution-grid-snake-dark.svg" />
 </picture>
-
 </div>
 
 <br>
 
----
-
 <div align="center">
-
-```
-    ✧･ﾟ: *✧･ﾟ:*    *:･ﾟ✧*:･ﾟ✧
-
-    "Let my thoughts come to you,
-     when I am gone,
-     like the afterglow of sunset
-     at the margin of starry silence."
-
-    ✧･ﾟ: *✧･ﾟ:*    *:･ﾟ✧*:･ﾟ✧
-```
-
-<sub>designed with poetry and code ✦ 2026</sub>
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img width="840" alt="Footer" src="./assets/footer-dark.svg" />
+</picture>
 </div>
