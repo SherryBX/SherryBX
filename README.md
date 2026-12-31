@@ -1,139 +1,33 @@
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img width="840" alt="Sherry — Systems, Reverse Engineering & Tooling" src="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/signature-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/signature-light.svg" />
+  <img width="132" alt="Sherry" src="./assets/signature-light.svg" />
 </picture>
 
-<br>
+Hi，我是 **Sherry** 👋
 
-<a href="https://sherry77.me/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/nav-blog-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/nav-blog-light.svg" />
-    <img height="32" alt="Blog sherry77.me" src="./assets/nav-blog-dark.svg" />
-  </picture>
-</a>
-&nbsp;
-<a href="https://github.com/SherryBX?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/nav-repos-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/nav-repos-light.svg" />
-    <img height="32" alt="Repositories" src="./assets/nav-repos-dark.svg" />
-  </picture>
-</a>
-&nbsp;
-<a href="https://github.com/SherryBX">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/nav-profile-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/nav-profile-light.svg" />
-    <img height="32" alt="@SherryBX" src="./assets/nav-profile-dark.svg" />
-  </picture>
-</a>
+平时折腾 Windows、Android 和逆向，偶尔写点自己用得上的小工具、油猴脚本和规则。  
+博客：[sherry77.me](https://sherry77.me/)
 
-<br><br>
+### 项目
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/overview-light.svg" />
-  <img width="840" alt="Account Overview" src="./assets/overview-dark.svg" />
-</picture>
-
-</div>
-
-### Selected Work
-
-<div align="center">
-
-<a href="https://github.com/SherryBX/XiaoQi-sgmodule">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-XiaoQi-sgmodule-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-XiaoQi-sgmodule-light.svg" />
-    <img width="410" alt="XiaoQi-sgmodule" src="./assets/card-XiaoQi-sgmodule-dark.svg" />
-  </picture>
-</a>&nbsp;&nbsp;
-<a href="https://github.com/SherryBX/Glaykuku">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-Glaykuku-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-Glaykuku-light.svg" />
-    <img width="410" alt="Glaykuku" src="./assets/card-Glaykuku-dark.svg" />
-  </picture>
-</a>
-
-<a href="https://github.com/SherryBX/librepods">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-librepods-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-librepods-light.svg" />
-    <img width="410" alt="librepods" src="./assets/card-librepods-dark.svg" />
-  </picture>
-</a>&nbsp;&nbsp;
-<a href="https://github.com/SherryBX/ZHIMOwriter">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-ZHIMOwriter-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-ZHIMOwriter-light.svg" />
-    <img width="410" alt="ZHIMOwriter" src="./assets/card-ZHIMOwriter-dark.svg" />
-  </picture>
-</a>
-
-<a href="https://github.com/SherryBX/md2picgo">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-md2picgo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-md2picgo-light.svg" />
-    <img width="410" alt="md2picgo" src="./assets/card-md2picgo-dark.svg" />
-  </picture>
-</a>&nbsp;&nbsp;
-<a href="https://github.com/SherryBX/ArticlePrintOptimizer">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-ArticlePrintOptimizer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-ArticlePrintOptimizer-light.svg" />
-    <img width="410" alt="ArticlePrintOptimizer" src="./assets/card-ArticlePrintOptimizer-dark.svg" />
-  </picture>
-</a>
-
-</div>
-
-<br>
-
-### More Projects
-
-| Repository | Focus | Stack |
+| 仓库 | 简介 | 技术 |
 |---|---|---|
-| **[yakit-hotpatch-skill](https://github.com/SherryBX/yakit-hotpatch-skill)** | Wrapped JSON decrypt-repack & re-sign templates for Yakit MITM | Yaklang · MITM |
-| **[DouyinSparkPanel](https://github.com/SherryBX/DouyinSparkPanel)** | Automated spark renewal with FastAPI panel & Feishu alerts | Python · Playwright |
-| **[iOS-Location-Spoofer-Web](https://github.com/SherryBX/iOS-Location-Spoofer-Web)** | Remote bypass toggle & parallel Amap / OSM / Photon search | HTML · MITM |
-| **[astro-gyoza](https://github.com/SherryBX/astro-gyoza)** | Source of [sherry77.me](https://sherry77.me/) static blog on Cloudflare Pages | Astro · React |
+| [XiaoQi-sgmodule](https://github.com/SherryBX/XiaoQi-sgmodule) | Shadowrocket 自用去广告模块，面向 iOS 50 MB 内存限制做了轻稳双版 | Shadowrocket |
+| [Glaykuku](https://github.com/SherryBX/Glaykuku) | Windows 原生悬浮命令启动器 | Rust · Tauri 2 · React |
+| [librepods](https://github.com/SherryBX/librepods) | AirPods Max 2 (A3454) + Android 17 / HyperOS 4 适配分支 | Kotlin · LSPosed |
+| [ZHIMOwriter](https://github.com/SherryBX/ZHIMOwriter) | 智茉微信公众号 Markdown 排版工作台 | TypeScript · React |
+| [md2picgo](https://github.com/SherryBX/md2picgo) | 批量将 Markdown 本地图片上传到图床并替换链接 | Python |
+| [ArticlePrintOptimizer](https://github.com/SherryBX/ArticlePrintOptimizer) | 论坛文章净化与打印 / PDF 导出油猴脚本 | JavaScript |
+| [yakit-hotpatch-skill](https://github.com/SherryBX/yakit-hotpatch-skill) | Yakit MITM 热补丁与加解密重签模板 | Yaklang |
+| [DouyinSparkPanel](https://github.com/SherryBX/DouyinSparkPanel) | 抖音火花续火面板（FastAPI + 飞书通知） | Python · Playwright |
+| [iOS-Location-Spoofer-Web](https://github.com/SherryBX/iOS-Location-Spoofer-Web) | 地图选点二开，加了远程开关和高德 / OSM 并行搜索 | HTML · MITM |
+| [astro-gyoza](https://github.com/SherryBX/astro-gyoza) | [sherry77.me](https://sherry77.me/) 博客源码 | Astro · React |
 
-<br>
+### 平时在用
 
-### Engineering Stack
+`Python` · `TypeScript` · `JavaScript` · `Rust` · `Kotlin` · `Tauri` · `Shadowrocket` · `Frida` · `Yakit`
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
-  <img width="840" alt="Engineering Stack" src="./assets/stack-dark.svg" />
-</picture>
-</div>
+---
 
-<br>
-
-### Contribution Activity
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SherryBX/SherryBX/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SherryBX/SherryBX/output/github-contribution-grid-snake.svg" />
-  <img width="840" alt="Contribution Snake" src="https://raw.githubusercontent.com/SherryBX/SherryBX/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-</div>
-
-<br>
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img width="840" alt="Footer" src="./assets/footer-dark.svg" />
-</picture>
-</div>
+> 每一个漫不经心的今天，都算是未来的一部分。
